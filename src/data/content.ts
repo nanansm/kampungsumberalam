@@ -16,10 +16,9 @@ export const NAMA_PANJANG = "Kampung Sumber Alam Resort";
 export const BOOKING_URL =
   "https://be.dip.id/booking/cekrooms?keyid=9dd581618cf12284f0e72f99c9316523";
 
-/** WhatsApp reservasi KSA: 0811 1211 7838 (Data Master KSA FINAL 9 Nov 2026,
- *  bab 01 §2; sama dengan flyer dan katalog WhatsApp Business KSA).
- *  Sebelumnya 6281110557838 dari situs lama — perlu konfirmasi KSA. */
-export const WA = "6281112117838";
+/** WhatsApp KSA di situs: by.U 0851 1144 6122 (AI agent + broadcast, Nanan 3 Des 2026).
+ *  AI meneruskan tamu ke WA reservasi 0811 1211 7838. */
+export const WA = "6285111446122";
 export const TELEPON = "+62262238000";
 export const TELEPON_TAMPIL = "(0262) 238000";
 export const TELEPON_ALT_TAMPIL = "(0262) 237700";
